@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "Roboto", sans-serif;
+}
+
+.container{
+    display:flex;
+    /* align-items: center;
+    justify-content: center;     */
+    width: 100%;
+    min-height: 100vh;
+}
+.sidebar{
+    width: 40%;
+    min-height: 100vh;
+    background-image: url(imgs/premium_photo-1674635304853-a2f074f09138.avif);
+    background-size: cover;
+    background-position: center;
+}
+.image-container{
+    background-color:rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.sidebar-image{
+    height: 292px;
+    width: auto;
+}
+.hero{
+    background-color: #EDF1F5;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.hero-main{
+    padding : 30px 50px;
+    font-weight: 700;
+    font-size :1.5rem;
+    line-height: 1.5;
+}
+.hero-form{
+    margin-top: 20px;
+}
+fieldset{
+    background-color:white;
+    border :none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+}
+.fieldset{
+    border :none;
+    font: inherit;
+    padding: 20px 50px;
+    display: grid;
+    gap:1rem;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom:30px;
+}
+h1{
+    padding: 20px 50px;
+}
+.form-group{
+    display: grid;
+    gap: 0.5rem;
+}   
+label{
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #555;
+}
+input{
+    padding: 6px;
+    font-size: 1.2rem;
+    border: 1px solid black;
+    outline: none;
+    border-radius: 4px;
+}
+input:focus{
+    background-color: #dffffb3f;
+}
+input:valid{
+    border: 1px solid greenyellow;
+}
+input:invalid{
+    border: 1px solid red;
+}
+
+.form-footer{
+    margin: 20px 50px;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.form-footer>button{
+    
+    width: 40%;;
+    padding: 15px 30px;
+    background-color: aqua;
+    border :none;
+    border-radius: 8px;
+    color :black;
+    letter-spacing: 1px;
+    font-weight: 800;
+    font-size: 16px;
+}
+.footer-text{
+    font-size: 16px;
+    font-weight: 600;
+}
+.footer-text>a{
+    text-decoration: none;
+    color: aqua;
+}
